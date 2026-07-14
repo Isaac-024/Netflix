@@ -1,0 +1,389 @@
+body{
+    margin: 0px;
+    background-color: black;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.background{
+    width: 100%;
+    max-width: 1920px;
+    height: 100%;
+    min-height: 996px;
+    margin: 0 auto;
+    background-image: radial-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)), url(background.jpg);
+    background-size: cover;
+    background-position: center;
+    border: 0.1px solid rgb(90, 43, 43);
+}
+.navbartun{
+    height: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.navbar{
+    width: 90%;
+    max-width: 1300px;
+    display: flex;
+    align-items:center;
+    gap:10px;
+}
+.logo{
+    width: 150px;
+    height: 40px;
+    background-image: url("logo.jpg");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.language-sele{
+    margin-left: auto;
+}
+.language{
+    height: 32px;
+    width: 120px;
+    color: white;
+    background:rgba(0,0,0,.5);
+    border:1px solid gray;
+    border-radius:4px;
+}
+.signin{
+    font-size: 20px;
+    height: 32px;
+    width: 120px;
+    color: white;
+    margin-left: 10px;
+    background-color: red;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor:pointer;
+    border-radius:4px;
+}
+.text{
+    width: 100%;
+    max-width: 1920px;
+    height: 720px;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.hero-content {
+    width: 100%;
+    max-width: 700px;
+    text-align: center;
+    font-size: 120%;
+
+}
+#Started{
+    font-size: 19px;
+    color: white;
+    background-color: red;
+    border-radius: 4px;
+}
+#mail{
+    color: white;
+    font-size: 20px;
+    background-color: rgba(0, 0, 0, 0.482);
+    border: 0.1px solid white;
+    border-radius: 4px;
+}
+.hero{
+    width: 100%;
+    max-width: 1920px;
+    margin: 0 auto;
+}
+#Trending{
+    color: white;
+}
+.actualbody{
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.images{
+    display: flex;
+    justify-content: space-evenly;
+}
+.image1{
+    width: 300px;
+    height: 400px;
+    display: flex;
+    background-image: url(img1.jpg);
+    background-size: cover;
+    border-radius: 10px;
+    margin: 10px;
+}
+#id1{
+    font-family: Arial;
+    font-weight: bolder;
+    position: relative;
+    top: 45%;
+    left: 5%;
+    font-size: 100px;
+    color: white;
+}
+.image2{
+    width: 300px;
+    height: 400px;
+    display: flex;
+    background-image: url(img2.jpg);
+    background-size: cover;
+    border-radius: 10px;
+    margin: 10px;
+}
+.image3{
+    width: 300px;
+    height: 400px;
+    display: flex;
+    background-image: url(img3.png);
+    background-size: cover;
+    border-radius: 10px;
+    margin: 10px;
+}
+.image4{
+    width: 300px;
+    height: 400px;
+    display: flex;
+    background-image: url(img4.jpg);
+    background-size: cover;
+    border-radius: 10px;
+    margin: 10px;
+}
+#more{
+    margin-top: 50px;
+    color: white;
+}
+.box1{
+    height: 265px;
+    width: 100%;
+    max-width: 300px;
+    background-color: rgba(58, 38, 77, 0.701);
+    border-radius: 10px;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+#enjoy{
+    color: white;
+    position: relative;
+    top: 20px;
+    left: 20px;
+}
+#watch{
+    width: 90%;
+    color: rgba(255, 255, 255, 0.527);
+    position: relative;
+    top: 40px;
+    left: 20px;
+    right: 20px;
+}
+.boxes{
+    display: flex;
+    justify-content: space-evenly;
+}
+.question{
+    margin-top: 50px;
+    color: white;
+}
+.Q1{
+    height: 90px;
+    width:  100%;
+    display: flex;
+    align-items: center;
+    padding-left: 10px;
+    font-size: 20px;
+    color: #FFFFFF;
+    background-color: rgb(79, 78, 78);
+    margin-top: 5px;
+    margin-bottom: 5px;
+    border-radius: 4px;
+}
+.panel{
+    display: flex;
+    justify-content: space-evenly;
+    color: white;
+}
+.email-box2{
+    margin: 10px;
+    text-align: center;
+}
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 1024px) {
+
+    .background {
+        min-height: 800px;
+    }
+
+    .text {
+        height: 600px;
+    }
+
+    .actualbody {
+        width: 90%;
+    }
+
+    .images {
+        flex-wrap: wrap;
+    }
+
+    .image1,
+    .image2,
+    .image3,
+    .image4 {
+        width: 40%;
+        height: 400px;
+    }
+
+    .boxes {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .box1 {
+        width: 45%;
+        max-width: none;
+        margin: 0;
+    }
+}
+
+
+/* =========================
+   PHONE
+========================= */
+
+@media (max-width: 600px) {
+
+    /* BACKGROUND */
+
+    .background {
+        min-height: 700px;
+    }
+
+
+    /* NAVBAR */
+
+    .navbartun {
+        height: 80px;
+    }
+
+    .navbar {
+        width: 90%;
+    }
+
+    .logo {
+        width: 90px;
+    }
+
+    .language {
+        width: 90px;
+    }
+
+    .signin {
+        width: 80px;
+        font-size: 14px;
+    }
+
+
+    /* HERO TEXT */
+
+    .text {
+        height: 550px;
+    }
+
+    .hero-content {
+        width: 90%;
+        font-size: 100%;
+    }
+
+    .hero-content h1 {
+        font-size: 32px;
+    }
+
+
+    /* EMAIL */
+
+    .email-box {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    #mail {
+        width: 90%;
+        height: 50px;
+    }
+
+    #Started {
+        height: 50px;
+        padding: 0 20px;
+    }
+
+
+    /* MAIN BODY */
+
+    .actualbody {
+        width: 90%;
+    }
+
+
+    /* TRENDING IMAGES */
+
+    .images {
+        justify-content: flex-start;
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        gap: 20px;
+    }
+
+    .image1,
+    .image2,
+    .image3,
+    .image4 {
+        min-width: 180px;
+        width: 180px;
+        height: 260px;
+        margin: 10px;
+    }
+
+    #id1 {
+        font-size: 70px;
+    }
+
+
+    /* MORE REASONS */
+
+    .boxes {
+        flex-direction: column;
+    }
+
+    .box1 {
+        width: 100%;
+        max-width: none;
+        height: 200px;
+        margin: 10px 0;
+    }
+
+
+    /* FAQ */
+
+    .Q1 {
+        width: 100%;
+        height: 70px;
+        font-size: 17px;
+    }
+
+
+    /* FOOTER EMAIL */
+
+    .email-box2 {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+}
